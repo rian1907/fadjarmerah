@@ -1,0 +1,16 @@
+{
+  "name": "PT Fadjar Merah Indonesia",
+  "short_name": "Fadjar Merah",
+  "description": "Perusahaan penyedia jasa keamanan, SDM, konsultasi, perdagangan dan konstruksi",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fafaf9",
+  "theme_color": "#991b1b",
+  "icons": [
+    {
+      "src": "/images/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

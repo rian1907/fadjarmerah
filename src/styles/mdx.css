@@ -1,0 +1,117 @@
+/* Blog prose typography */
+.prose-blog {
+  --tw-prose-body: var(--color-text-primary);
+  --tw-prose-headings: var(--color-primary-900);
+  --tw-prose-links: var(--color-primary-700);
+  line-height: 1.8;
+  font-size: 1.0625rem;
+}
+
+.prose-blog h1,
+.prose-blog h2,
+.prose-blog h3,
+.prose-blog h4 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  color: var(--color-primary-900);
+  margin-top: 2em;
+  margin-bottom: 0.75em;
+}
+
+.prose-blog h1 { font-size: 2rem; }
+.prose-blog h2 { font-size: 1.5rem; }
+.prose-blog h3 { font-size: 1.25rem; }
+
+.prose-blog p {
+  margin-bottom: 1.25em;
+  color: var(--color-text-primary);
+}
+
+.prose-blog a {
+  color: var(--color-primary-700);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  transition: color var(--transition-base);
+}
+
+.prose-blog a:hover {
+  color: var(--color-primary-500);
+}
+
+.prose-blog ul,
+.prose-blog ol {
+  margin-bottom: 1.25em;
+  padding-left: 1.5em;
+}
+
+.prose-blog ul { list-style-type: disc; }
+.prose-blog ol { list-style-type: decimal; }
+
+.prose-blog li {
+  margin-bottom: 0.5em;
+}
+
+.prose-blog blockquote {
+  border-left: 4px solid var(--color-accent-500);
+  padding: 1em 1.5em;
+  margin: 1.5em 0;
+  background-color: var(--color-accent-50);
+  border-radius: 0 0.5rem 0.5rem 0;
+  font-style: italic;
+  color: var(--color-text-secondary);
+}
+
+.prose-blog code {
+  background-color: #f5f5f4;
+  padding: 0.2em 0.4em;
+  border-radius: 0.25rem;
+  font-size: 0.875em;
+}
+
+.prose-blog pre {
+  background-color: #1c1917;
+  color: #fafaf9;
+  padding: 1.25em;
+  border-radius: 0.5rem;
+  overflow-x: auto;
+  margin: 1.5em 0;
+}
+
+.prose-blog pre code {
+  background: transparent;
+  padding: 0;
+  border-radius: 0;
+}
+
+.prose-blog img {
+  border-radius: 0.75rem;
+  margin: 2em 0;
+}
+
+.prose-blog hr {
+  border-color: var(--color-accent-200);
+  margin: 2em 0;
+}
+
+.prose-blog table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.5em 0;
+}
+
+.prose-blog th,
+.prose-blog td {
+  padding: 0.75em 1em;
+  border: 1px solid #e7e5e4;
+  text-align: left;
+}
+
+.prose-blog th {
+  background-color: var(--color-primary-50);
+  font-weight: 600;
+}
+
+.prose-blog strong {
+  font-weight: 700;
+  color: var(--color-text-primary);
+}

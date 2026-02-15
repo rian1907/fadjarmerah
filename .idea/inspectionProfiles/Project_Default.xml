@@ -1,0 +1,33 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="Eslint" enabled="true" level="WARNING" enabled_by_default="true" />
+    <inspection_tool class="PyPackageRequirementsInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredPackages">
+        <list>
+          <option value="fastapi" />
+          <option value="uvicorn" />
+          <option value="pydantic" />
+          <option value="pydantic-settings" />
+          <option value="python-multipart" />
+          <option value="opencv-python" />
+          <option value="numpy" />
+          <option value="Pillow" />
+          <option value="scikit-image" />
+          <option value="ultralytics" />
+          <option value="mediapipe" />
+          <option value="face-recognition" />
+          <option value="dlib" />
+          <option value="torch" />
+          <option value="torchvision" />
+          <option value="psycopg2-binary" />
+          <option value="requests" />
+          <option value="pyyaml" />
+          <option value="python-dotenv" />
+          <option value="insightface" />
+          <option value="onnxruntime-gpu" />
+        </list>
+      </option>
+    </inspection_tool>
+  </profile>
+</component>
